@@ -1,0 +1,18 @@
+{
+	"common.save": "저장",
+	"common.cancel": "취소",
+	"common.delete": "삭제",
+	"common.edit": "편집",
+	"common.search": "검색",
+	"common.confirm": "확인",
+	"common.close": "닫기",
+	"login.title": "로그인",
+	"login.email": "이메일",
+	"login.password": "비밀번호",
+	"login.submit": "로그인",
+	"login.forgotPassword": "비밀번호를 잊으셨나요?",
+	"dashboard.welcome": "환영합니다",
+	"dashboard.stats.users": "사용자",
+	"dashboard.stats.active": "활성",
+	"dashboard.stats.pending": "대기 중"
+}

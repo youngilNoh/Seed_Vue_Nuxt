@@ -1,0 +1,19 @@
+
+{
+	"common.save": "Save",
+	"common.cancel": "Cancel",
+	"common.delete": "Delete",
+	"common.edit": "Edit",
+	"common.search": "Search",
+	"common.confirm": "Confirm",
+	"common.close": "Close",
+	"login.title": "Login",
+	"login.email": "Email",
+	"login.password": "Password",
+	"login.submit": "Sign In",
+	"login.forgotPassword": "Forgot Password?",
+	"dashboard.welcome": "Welcome",
+	"dashboard.stats.users": "Users",
+	"dashboard.stats.active": "Active",
+	"dashboard.stats.pending": "Pending"
+}
